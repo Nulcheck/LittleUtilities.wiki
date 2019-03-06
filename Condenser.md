@@ -1,7 +1,7 @@
 The condenser block is used to make condensed blocks from 9 items. It does not need any power for it to work, all it needs is 9 items to condense them into 1 block. To uncondense a block, use the normal crafting grid.
 
 ## Recipe
-
+![](https://i.gyazo.com/baae7e1f0ea35b57e67f43dcc93a6267.png)
 
 ## Items/Condensed Blocks List
 <p><details><summary>Condensed Items</summary><p>
