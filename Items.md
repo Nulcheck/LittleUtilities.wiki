@@ -1,8 +1,8 @@
 There aren't a whole lot of items in the mod, but they are useful.
 
 ### Items
-* [[Heating Element|Heating_Element]]
-* [[Leather Scraps|Leather_Scraps]]
-* [[Pure Quartz|Pure_Quartz]]
+* [[Heating Element|Heating-Element]]
+* [[Leather Scraps|Leather-Scraps]]
+* [[Pure Quartz|Pure-Quartz]]
 * [[Sponge]]
-* [[Zombie Curing Kit|Zombie_Curing_Kit]]
+* [[Zombie Curing Kit|Zombie-Curing-Kit]]
