@@ -1,12 +1,12 @@
 There are quite a few blocks in the mod, most of which are a condensed version of an item. But there's also other useful blocks.
 
 ### Blocks
-* [[Condensed Blocks|Condensed_Blocks]]
+* [[Condensed Blocks|Condensed-Blocks]]
 * [[Condenser]]
-* [[Lava Cobblestone|Lava_Cobblestone]]
-* [[Lava Obsidian|Lava_Obsidian]]
-* [[Lava Stone|Lava_Stone]]
-* [[Metal Bars|Metal_Bars]]
-* [[Pure Quartz Block|Pure_Quartz_Block]]
+* [[Lava Cobblestone|Lava-Cobblestone]]
+* [[Lava Obsidian|Lava-Obsidian]]
+* [[Lava Stone|Lava-Stone]]
+* [[Metal Bars|Metal-Bars]]
+* [[Pure Quartz Block|Pure-Quartz-Block]]
 * [[Reservoirs]]
-* [[Snow Melter|Snow_Melter]]
+* [[Snow Melter|Snow-Melter]]
