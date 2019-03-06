@@ -1,6 +1,6 @@
 Condensed blocks are made in the [[condenser]]. To make a condensed block, take 9 of an item and put it in the condenser. You will receive 1 block from 9 items. To uncondense a block, or get the items back, put the condensed block anywhere in the normal crafting grid.
 
-## Items/Condensed Blocks List
+### Items/Condensed Blocks List
 <p><details><summary>Condensed Items</summary><p>
 
 * Ghast Tear
