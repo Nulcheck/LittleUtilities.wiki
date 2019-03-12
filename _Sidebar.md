@@ -18,4 +18,4 @@
 * [[Other]]
   * [[Events]]
   * [[Recipes]]
-  * [[Mod Integration]]
+* [[For Developers: Mod Integration|Mod-Integration]]
