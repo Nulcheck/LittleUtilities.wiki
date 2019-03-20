@@ -99,4 +99,14 @@ These recipes can be configured in the config options. Disabling these will prev
 ![](https://i.gyazo.com/177bdd7ff131e4259cb579f973ef9403.png)
 
 ![](https://i.gyazo.com/739f17028e965994646a2ae101422c84.png)
+
+![](https://i.gyazo.com/b7e2aa634f162103ead19875cdc7170a.png)
+
+![](https://i.gyazo.com/c1213368563caa4645a340c781efc3bf.png)
+
+![](https://i.gyazo.com/954379315be2d61b8bcf74689a3a5391.png)
+
+![](https://i.gyazo.com/33fc8f7a4869d714845cb181a4594af8.png)
+
+![](https://i.gyazo.com/bee9552834e1d22e2d33509383bf00b9.png)
 </p></details></p>
