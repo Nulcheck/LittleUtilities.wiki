@@ -1,4 +1,4 @@
-Welcome to the WikiPages of LittleUtilities mod!
+Welcome to the LittleUtilities Wiki!
 
 Mod developed by MCE626. **You are allowed to use this mod in modpacks, no need to ask.**
 
