@@ -1,6 +1,8 @@
 ## List of Recipes for Vanilla Items
 These recipes can be configured in the config options. Disabling these will prevent these items from being crafted.
 
+_**NOTE**: I suggest to turn off the crafting recipe for making bones and blaze rods in the config if you have a mod that adds a pulverizer of some sort installed, as this would be and easy dupe of these items._
+
 <p><details><summary>Saddle and Horse Armor</summary><p>
 
 ![](https://i.gyazo.com/3519eb818c9acf7f91ad7520081d8fa2.png)
