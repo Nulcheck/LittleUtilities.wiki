@@ -6,5 +6,5 @@ Lava cobblestone is a decoration block which gives off light, yet doesn't hurt e
 You can also take a lava bucket and shift right click cobblestone to obtain the block. Shift right click with an empty bucket to turn it back into cobblestone.
 
 ## Trivia
-* This block was originally in one of MCE626 other, now discontinued mods. It served the same purpose as is does in this mod.
+* This block was originally in one of MCE626's other, now discontinued mods. It served the same purpose as is does in this mod.
 * The idea came to mind when MCE626 wanted light in a corner, but didn't want lava to catch things on fire, yet also wanted to keep the walls made of stone.
