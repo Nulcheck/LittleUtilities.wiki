@@ -2,7 +2,7 @@ Welcome to the LittleUtilities Wiki!
 
 Mod developed by MCE626. **You are allowed to use this mod in modpacks, no need to ask.**
 
-This mod now has a config for you to disable items and features. Disabling an item does not remove it from the world, it simply prevents the item from being crafted. Some items are obtained not from crafting and disabling the item will disable them from being dropped by entities or being generated in dungeon loot chests.
+This mod now has a config for you to disable items and features. Disabling an item does not remove it from the world, it simply prevents the item from being crafted. Some items are obtained not from crafting and disabling the item will prevent them from being dropped by entities or being generated in dungeon loot chests.
 
 If an item is disabled, a tooltip will show up saying it has been disabled. This makes it easier for modpack players to tell if an item has been disabled so they don't spend hours trying to figure out how to get it, then find out a modpack author disabled it. 
 
