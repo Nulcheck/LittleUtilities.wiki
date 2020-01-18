@@ -3,7 +3,7 @@ The condenser block is used to make condensed blocks from 9 items. It does not n
 ## Recipe
 ![](https://i.gyazo.com/baae7e1f0ea35b57e67f43dcc93a6267.png)
 
-## Items/Condensed Blocks List
+## Condensed Items/Blocks List
 <p><details><summary>Condensed Items</summary><p>
 
 * Ghast Tear
