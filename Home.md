@@ -11,7 +11,7 @@ LittleUtilities first started off as a joke mod under the name BlazeSword. The m
 
 More stuff was added to the mod later on, and MCE626 renamed it to LittleUtilities. Mainly crafting recipe additions, but now adds some useful blocks and items. The mod was first added in a technic pack called Technology and Magic REVAMPED, then it was later released on CurseForge for others to download and add in modpacks.
 
-> I was playing a modpack a friend made with a ton of mods, and there were some useful things I thought of, yet the mods in the modpack didn't have them. So I did it myself. And, some items in this might even be useful for other mods.
+> I was playing a modpack a friend made with a ton of mods, and there were some useful things I thought of, yet none of the mods in the pack had them. So I did it myself. And, some items in this might even be useful for other mods.
 
 ## For Developers
 [[Setting up in Development Environment|Mod-Integration]]
