@@ -17,5 +17,5 @@
   * [[Zombie Curing Kit|Zombie-Curing-Kit]]
 * [[Other]]
   * [[Events]]
-  * [[Recipes]]
+  * [[Vanilla Recipe Tweaks]]
 * [[For Developers: Mod Integration|Mod-Integration]]
