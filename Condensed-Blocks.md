@@ -58,7 +58,7 @@ Blocks such as rotten flesh, spider eye, pufferfish,  and any other blocks that
 
 There are some blocks that aren't really eaten, but act in a similar way of the edible blocks. The ender pearl block, when right clicked will try to randomly teleport you up to 20 blocks away, like an enderman.
 
-Any block that is usable/edible will tell you on the tool tip/WAILA. Upon using the block, it will shrink slightly and say how many uses it has left. Once you use the last of it, it disappears. If there is at least one use left, you can shift right click with the item of that block to "add" it to the stack/block, all the way back up to 9 uses/9 items.
+Any block that is usable/edible will tell you on the tool tip/WAILA. Upon using the block, it will shrink slightly and say how many uses it has left. Once you use the last of it, it disappears. If there is at least one use left, you can shift right click with the item of that block to "add" it to the block; all the way back up to 9 uses/9 items.
 
 The tool tip will tell you if you can eat the block, or if it's just usable.
 
