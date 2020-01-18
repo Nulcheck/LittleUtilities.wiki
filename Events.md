@@ -17,4 +17,4 @@ Blocks that can be dyed:
 You can get [[lava cobblestone|lava-cobblestone]], [[lava obsidian|lava-obsidian]], and [[lava stone|lava-stone]] by shift right clicking the respective blocks with a lava bucket. Shift right clicking them with an empty bucket will turn it back into the normal block and give you back the bucket of lava.
 
 ## Condensed Blocks
-For condensed blocks that can be eaten/used you can put items back into the block by shift right clicking the block with the item that corresponds to it. This will add it to the block, raising it up, with a max of 9 items in a block. You can do this as long as there's at least 1 item left in the block.
+For condensed blocks that can be eaten/used you can put items back into the block by shift right clicking the block with the item that corresponds to it. This will add it to the block with a max of 9 items in a block. You can do this as long as there's at least 1 item left in the block.
