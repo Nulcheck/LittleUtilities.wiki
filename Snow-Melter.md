@@ -10,5 +10,5 @@ The recipe uses the [[Heating Element|Heating-Element]].
 ![](https://i.gyazo.com/95c76375fa3e44ffea4fe71367fb3c24.png)
 
 ## Trivia
-* The idea came from when MCE626 was making a build, and didn't want snow in an area, but didn't want the light from torches or glowstone. So he came up with this block.
+* The idea came from when MCE626 (Now known as "Nulcheck") was making a build, and didn't want snow in an area, but didn't want the light from torches or glowstone. So he came up with this block.
 * The heating element texture on the block is similar to the blast furnace texture for Minecraft 1.14
