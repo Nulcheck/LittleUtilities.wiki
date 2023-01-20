@@ -9,4 +9,4 @@ You can find from 1 to 3 pure quartz in dungeon, jungle temple and abandoned min
 ![](https://i.gyazo.com/ff1ea8a210470f0c982d569b5af76847.png)
 
 ## Trivia
-* This item was first actually in another one of MCE626's mod, which has now been discontinued. The purpose of the item in that mod wasn't the same as it is in this mod. The texture and name is the same though.
+* This item was first actually in another MCE626 (Now known as "Nulcheck") mod, which has now been discontinued. The purpose of the item in that mod wasn't the same as it is in this mod. The texture and name is the same though.
